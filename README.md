@@ -1,6 +1,6 @@
 # Real World Assets (RWA) Tokenization Smart Contract
 
-A Solana smart contract for tokenizing real-world assets, enabling fractional ownership and seamless transfer of physical assets on the blockchain. Feel free to reach out of me when you have any question [Telegram: https://t.me/DevCutup, Whatsapp: https://wa.me/13137423660].
+A Solana smart contract for tokenizing real-world assets, enabling fractional ownership and seamless transfer of physical assets on the blockchain. Feel free to reach out of me when you have any question [Whatsapp: https://wa.me/18107102100, Telegram: https://t.me/JanusCutup, gmail: devcutup@gmail.com].
 
 ## Overview
 
@@ -219,6 +219,7 @@ The contract can be configured through the `initialize` instruction:
 
 ## Contact Information
 
-- **X (Twitter)**: [@devcutup](https://twitter.com/devcutup)
-- **Telegram**: [@DevCutup](https://t.me/DevCutup)
-- **WhatsApp**: [Contact via WhatsApp](https://wa.me/13137423660)
+- **Gmail**: devcutup@gmail.com
+- **X (Twitter)**: https://twitter.com/devcutup
+- **Telegram**: https://t.me/JanusCutup
+- **WhatsApp**: https://wa.me/18107102100
